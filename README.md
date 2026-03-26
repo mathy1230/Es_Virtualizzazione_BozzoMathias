@@ -13,4 +13,4 @@ Il progetto ha due obbiettivi:
 ## Presentazione Prezi
 Tutti i concetti teorici e le spiegazioni tecniche sono stati sviluppati in una presentazione dinamica.
 
-🔗 **[Clicca qui per visualizzare la presentazione su Prezi](https://prezi.com/view/79eQQywHZUt7b6KTGUit/?referral_token=IGzyFdlnB3FN)**
+🔗 **[Clicca qui per visualizzare la presentazione su Prezi](https://prezi.com/view/Ae39MPU8uaxW5TKIULXO/?referral_token=IGzyFdlnB3FN)**
